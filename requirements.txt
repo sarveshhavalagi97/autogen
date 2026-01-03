@@ -1,0 +1,8 @@
+autogen-agentchat
+dotenv
+pydantic
+asyncio
+autogen-ext[openai]
+autogen-ext[ollama]
+autogen-ext[gemini]
+autogen_core
